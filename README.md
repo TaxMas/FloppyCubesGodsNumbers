@@ -82,7 +82,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
     <td rowspan="2">192</td>
     <td>HTM</td>
     <td><b>8</b></td>
-    <td><code>U L B R L B L F</code></td>
+    <td><code>F L B R L B L F</code></td>
   </tr>
   <tr>
     <td>STM</td>
