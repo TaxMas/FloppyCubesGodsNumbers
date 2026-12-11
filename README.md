@@ -203,7 +203,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
     <td align="right">4</td>
     <td></td>
     <td align="right">4754</td>
-    <td align="right">3941</td>
+    <td align="right">3641</td>
     <td align="right">86972</td>
     <td align="right">1076848</td>
   </tr>
