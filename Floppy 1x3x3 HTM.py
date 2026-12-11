@@ -98,3 +98,20 @@ def show(scramble):
 
 solve("R B R L")
 show("R B R L")
+
+
+depth_table = {}
+
+for floppy in tabla:
+    len_solution = len(floppy.scramble)
+    depth_table[len_solution] = depth_table.get(len_solution, 0) + 1
+
+print("Depth distribution:")
+print("-" * 25)
+for depth, count in sorted(depth_table.items()):
+    print(f"Depth {depth:>3}: {count:>6}")
+print("-" * 25)
+
+
+average = sum(len(floppy.scramble) for floppy in tabla) / len(tabla)
+print(f"Average: {average:.3f}")
