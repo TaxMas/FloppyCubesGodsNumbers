@@ -12,6 +12,62 @@ At each depth, only new positions that have not been discovered before are added
 
 Eventually, the algorithm reaches a depth at which no new positions can be generated. At that point, every reachable state has already been explored, so the search stops. The last depth that produced new positions is the God Number for the chosen puzzle and move metric.
 
+# Cube state count
+
+The total number of possible configurations of a $1 \times n \times n$ cube is given by:
+
+$$
+N(n) = 4! \cdot 2^{3e} \cdot (4!)^{2k} \cdot 2^{2ke} \cdot 6^{k^2} \cdot \left(\frac{1}{4}\right)^{1-e}
+$$
+
+where:
+
+- $n$ is the puzzle size.
+- $`e = \begin{cases} 1 & \text{if } n \text{ is odd} \\ 0 & \text{if } n \text{ is even} \end{cases}`$
+- $`k = \left\lfloor \frac{n-2}{2} \right\rfloor`$
+
+Each factor accounts for a different group of pieces:
+
+- **Corners:** $4!$, accounting for the permutations of the four corner pieces.
+- **Middle Edges:** $2^{3e}$, accounting for their orientations. Since the orientation of the last edge is determined by the other three, only three independent binary choices exist. They only exist on odd-sized cubes.
+- **Wings:** $(4!)^{2k}$. Each set of wings has $4!$ possible permutations, and there are $k$ sets per axis. The factor of $2$ accounts for the edges of both axes.
+- **Plus Centers:** $2^{2ke}$. Each set of plus centers has $2$ possible arrangements, and there are $k$ sets per axis. The factor of $2$ accounts for both axes. They only exist on odd-sized cubes.
+- **X-Centers:** $6^{k^2}$. Each set of x-centers has $6$ possible arrangements, and there are $k^2$ sets per axis.
+- **Fixed centers correction:** $\left(\frac{1}{4}\right)^{1-e}$. Even-sized cubes have no fixed centers, so rotating the whole cube does not change its state. This removes the $4$ equivalent orientations that would otherwise be counted as different configurations.
+
+<table>
+  <tr>
+    <th>Cube</th>
+    <td align="center">1×2×2</td>
+    <td align="center">1×3×3</td>
+    <td align="center">1×4×4</td>
+    <td align="center">1×5×5</td>
+    <td align="center">1×6×6</td>
+    <td align="center">1×7×7</td>
+  </tr>
+
+  <tr>
+    <th>Combinations</th>
+    <td align="right">6</td>
+    <td align="right">192</td>
+    <td align="right">20,736</td>
+    <td align="right">2,654,208</td>
+    <td align="right">2,579,890,176</td>
+    <td align="right">1,320,903,770,112</td>
+  </tr>  
+</table>
+
+## Python implementation
+
+You can use this Python code to compute the number of configurations for any $n \geq 2$:
+
+```python
+def N(n):
+    e = n % 2
+    k = (n - 2) // 2
+    return 24 * 8**e * 576**k * 4**(k * e) * 6**(k**2) // 4**(1 - e)
+```
+
 # Progress indicator
 
 Since the 1×5×5 cube has a much larger state space than the other puzzles, its computation can take a considerable amount of time.
