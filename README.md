@@ -1,6 +1,8 @@
-# God's Numbers for 1×3×3, 1×4×4, and 1×5×5 Rubik's Cubes
+# God's Numbers for 1×2×2, 1×3×3, 1×4×4, and 1×5×5 Rubik's Cubes
 
 This repository contains Python programs used to compute the God Numbers of the 1×3×3, 1×4×4, and 1×5×5 Rubik's Cubes under different move metrics.
+
+The 1×2×2 case has also been included. However, since its solution is trivial, its God Number was calculated by hand rather than using a computer program.
 
 The program starts from the solved state of the puzzle and performs a breadth-first search (BFS) through the state space.
 
@@ -20,6 +22,12 @@ Please note that this percentage only reflects the progress of the main search. 
 
 # Notation
 Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see the meaning of each metric.
+
+## 1×2×2 Cube
+
+- **F**: Turn the front layer 180°.
+- **R**: Turn the right layer 180°.
+
 ## 1×3×3 Cube
 
 - **F**: Turn the front layer 180°.
@@ -78,6 +86,14 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
   </tr>
 
   <tr>
+    <td>1×2×2</td>
+    <td>6</td>
+    <td>HTM</td>
+    <td><b>3</b></td>
+    <td><code>F R F</code></td>
+  </tr>
+
+  <tr>
     <td rowspan="2">1×3×3</td>
     <td rowspan="2">192</td>
     <td>HTM</td>
@@ -120,12 +136,13 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 <table>
   <tr>
     <th>Moves</th>
-    <th>1x3x3 HTM</th>
-    <th>1x3x3 STM</th>
-    <th>1x4x4 OBTM</th>
-    <th>1x4x4 BTM</th>
-    <th>1x5x5 OBTM</th>
-    <th>1x5x5 BTM</th>
+    <th>1×2×2 HTM</th>
+    <th>1×3×3 HTM</th>
+    <th>1×3×3 STM</th>
+    <th>1×4×4 OBTM</th>
+    <th>1×4×4 BTM</th>
+    <th>1×5×5 OBTM</th>
+    <th>1×5×5 BTM</th>
   </tr>
 
   <tr>
@@ -136,10 +153,12 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
     <td align="right">1</td>
     <td align="right">1</td>
     <td align="right">1</td>
+    <td align="right">1</td>
   </tr>
 
   <tr>
     <td>1</td>
+    <td align="right">2</td>
     <td align="right">4</td>
     <td align="right">6</td>
     <td align="right">6</td>
@@ -150,6 +169,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 
   <tr>
     <td>2</td>
+    <td align="right">2</td>
     <td align="right">10</td>
     <td align="right">17</td>
     <td align="right">24</td>
@@ -160,6 +180,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 
   <tr>
     <td>3</td>
+    <td align="right">1</td>
     <td align="right">24</td>
     <td align="right">40</td>
     <td align="right">91</td>
@@ -170,6 +191,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 
   <tr>
     <td>4</td>
+    <td></td>
     <td align="right">53</td>
     <td align="right">72</td>
     <td align="right">339</td>
@@ -180,6 +202,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 
   <tr>
     <td>5</td>
+    <td></td>
     <td align="right">64</td>
     <td align="right">39</td>
     <td align="right">1086</td>
@@ -190,6 +213,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 
   <tr>
     <td>6</td>
+    <td></td>
     <td align="right">31</td>
     <td align="right">17</td>
     <td align="right">2670</td>
@@ -200,6 +224,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 
   <tr>
     <td>7</td>
+    <td></td>
     <td align="right">4</td>
     <td></td>
     <td align="right">4754</td>
@@ -210,6 +235,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 
   <tr>
     <td>8</td>
+    <td></td>
     <td align="right">1</td>
     <td></td>
     <td align="right">5562</td>
@@ -222,6 +248,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
     <td>9</td>
     <td></td>
     <td></td>
+    <td></td>
     <td align="right">4139</td>
     <td></td>
     <td align="right">593184</td>
@@ -232,6 +259,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
     <td>10</td>
     <td></td>
     <td></td>
+    <td></td>
     <td align="right">1772</td>
     <td></td>
     <td align="right">834637</td>
@@ -240,6 +268,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 
   <tr>
     <td>11</td>
+    <td></td>
     <td></td>
     <td></td>
     <td align="right">292</td>
@@ -254,12 +283,14 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
     <td align="right">202056</td>
     <td></td>
   </tr>
 
   <tr>
     <td>13</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -274,12 +305,14 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
     <td align="right">1032</td>
     <td></td>
   </tr>
 
   <tr>
     <td>Total</td>
+    <td align="center">6</td>
     <td align="center" colspan="2">192</td>
     <td align="center" colspan="2">20,736</td>
     <td align="center" colspan="2">2,654,208</td>
@@ -287,6 +320,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 
   <tr>
     <td>Average</td>
+    <td align="right">1.5</td>
     <td align="right">4.427</td>
     <td align="right">3.880</td>
     <td align="right">7.672</td>
