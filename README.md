@@ -182,7 +182,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
     <td>5</td>
     <td align="right">64</td>
     <td align="right">39</td>
-    <td align="right">1089</td>
+    <td align="right">1086</td>
     <td align="right">5257</td>
     <td align="right">5704</td>
     <td align="right">96018</td>
