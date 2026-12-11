@@ -117,4 +117,184 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th>Moves</th>
+    <th>1x3x3 HTM</th>
+    <th>1x3x3 STM</th>
+    <th>1x4x4 OBTM</th>
+    <th>1x4x4 BTM</th>
+    <th>1x5x5 OBTM</th>
+    <th>1x5x5 BTM</th>
+  </tr>
 
+  <tr>
+    <td>0</td>
+    <td align="right">1</td>
+    <td align="right">1</td>
+    <td align="right">1</td>
+    <td align="right">1</td>
+    <td align="right">1</td>
+    <td align="right">1</td>
+  </tr>
+
+  <tr>
+    <td>1</td>
+    <td align="right">4</td>
+    <td align="right">6</td>
+    <td align="right">6</td>
+    <td align="right">12</td>
+    <td align="right">8</td>
+    <td align="right">20</td>
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td align="right">10</td>
+    <td align="right">17</td>
+    <td align="right">24</td>
+    <td align="right">73</td>
+    <td align="right">44</td>
+    <td align="right">206</td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td align="right">24</td>
+    <td align="right">40</td>
+    <td align="right">91</td>
+    <td align="right">388</td>
+    <td align="right">232</td>
+    <td align="right">1828</td>
+  </tr>
+
+  <tr>
+    <td>4</td>
+    <td align="right">53</td>
+    <td align="right">72</td>
+    <td align="right">339</td>
+    <td align="right">1823</td>
+    <td align="right">1206</td>
+    <td align="right">15356</td>
+  </tr>
+
+  <tr>
+    <td>5</td>
+    <td align="right">64</td>
+    <td align="right">39</td>
+    <td align="right">1089</td>
+    <td align="right">5257</td>
+    <td align="right">5704</td>
+    <td align="right">96018</td>
+  </tr>
+
+  <tr>
+    <td>6</td>
+    <td align="right">31</td>
+    <td align="right">17</td>
+    <td align="right">2670</td>
+    <td align="right">9269</td>
+    <td align="right">23820</td>
+    <td align="right">454889</td>
+  </tr>
+
+  <tr>
+    <td>7</td>
+    <td align="right">4</td>
+    <td></td>
+    <td align="right">4754</td>
+    <td align="right">3941</td>
+    <td align="right">86972</td>
+    <td align="right">1076848</td>
+  </tr>
+
+  <tr>
+    <td>8</td>
+    <td align="right">1</td>
+    <td></td>
+    <td align="right">5562</td>
+    <td align="right">272</td>
+    <td align="right">264308</td>
+    <td align="right">905210</td>
+  </tr>
+
+  <tr>
+    <td>9</td>
+    <td></td>
+    <td></td>
+    <td align="right">4139</td>
+    <td></td>
+    <td align="right">593184</td>
+    <td align="right">103548</td>
+  </tr>
+
+  <tr>
+    <td>10</td>
+    <td></td>
+    <td></td>
+    <td align="right">1772</td>
+    <td></td>
+    <td align="right">834637</td>
+    <td align="right">284</td>
+  </tr>
+
+  <tr>
+    <td>11</td>
+    <td></td>
+    <td></td>
+    <td align="right">292</td>
+    <td></td>
+    <td align="right">617356</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>12</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td align="right">202056</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>13</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td align="right">23648</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>14</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td align="right">1032</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Total</td>
+    <td align="right">192</td>
+    <td align="right">192</td>
+    <td align="right">20,736</td>
+    <td align="right">20,736</td>
+    <td align="right">2,654,208</td>
+    <td align="right">2,654,208</td>
+  </tr>
+
+  <tr>
+    <td>Average</td>
+    <td align="right">4.427</td>
+    <td align="right">3.880</td>
+    <td align="right">7.672</td>
+    <td align="right">5.699</td>
+    <td align="right">9.842</td>
+    <td align="right">7.155</td>
+  </tr>
+</table>
