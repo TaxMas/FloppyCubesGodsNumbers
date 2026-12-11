@@ -1,4 +1,4 @@
-# God Numbers for 1×3×3, 1×4×4, and 1×5×5 Rubik's Cubes
+# God's Numbers for 1×3×3, 1×4×4, and 1×5×5 Rubik's Cubes
 
 This repository contains Python programs used to compute the God Numbers of the 1×3×3, 1×4×4, and 1×5×5 Rubik's Cubes under different move metrics.
 
