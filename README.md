@@ -280,12 +280,9 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 
   <tr>
     <td>Total</td>
-    <td align="right">192</td>
-    <td align="right">192</td>
-    <td align="right">20,736</td>
-    <td align="right">20,736</td>
-    <td align="right">2,654,208</td>
-    <td align="right">2,654,208</td>
+    <td align="center" colspan="2">192</td>
+    <td align="center" colspan="2">20,736</td>
+    <td align="center" colspan="2">2,654,208</td>
   </tr>
 
   <tr>
