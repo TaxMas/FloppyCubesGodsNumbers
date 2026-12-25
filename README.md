@@ -132,7 +132,7 @@ Please note that this percentage only reflects the progress of the main search. 
 
 # Metrics
 
-Since these puzzles are cuboids, only 180° turns are considered. Each one counts as a single move, and whole-puzzle rotations are free.
+Each 180° turn counts as a single move, and whole-puzzle rotations are free.
 
 - **HTM** (Half Turn Metric): any turn of an outer face counts as 1 move.
 - **SSTM** (Single Slice Turn Metric): any turn of any single layer, outer or inner, counts as 1 move.
