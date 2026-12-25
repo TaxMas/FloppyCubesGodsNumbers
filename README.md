@@ -199,8 +199,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
   </tr>
 
   <tr>
-    <td rowspan="3">1×5×5</td>
-    <td rowspan="3">2,654,208</td>
+    <td rowspan="4">1×5×5</td>
+    <td rowspan="4">2,654,208</td>
     <td>OBTM</td>
     <td><b>14</b></td>
     <td><code>F B R Fw Bw Rw F B R Fw Rw Bw Rw Bw</code></td>
@@ -212,8 +212,13 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
   </tr>
   <tr>
     <td>SSTM</td>
-    <td><b>13</b></td>
-    <td><code>F R L Fw Rw Fw Rw Lw Fw Rw b R L</code></td>
+    <td><b></b></td>
+    <td><code></code></td>
+  </tr>
+  <tr>
+    <td>ATM</td>
+    <td><b></b></td>
+    <td><code></code></td>
   </tr>
 </table>
 
@@ -232,10 +237,12 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <th>1×5×5 OBTM</th>
     <th>1×5×5 BTM</th>
     <th>1×5×5 SSTM</th>
+    <th>1×5×5 ATM</th>
   </tr>
 
   <tr>
     <td>0</td>
+    <td align="right">1</td>
     <td align="right">1</td>
     <td align="right">1</td>
     <td align="right">1</td>
@@ -259,7 +266,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">14</td>
     <td align="right">8</td>
     <td align="right">20</td>
-    <td align="right">10</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 
   <tr>
@@ -273,7 +281,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">97</td>
     <td align="right">44</td>
     <td align="right">206</td>
-    <td align="right">63</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 
   <tr>
@@ -287,7 +296,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">555</td>
     <td align="right">232</td>
     <td align="right">1828</td>
-    <td align="right">388</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 
   <tr>
@@ -301,7 +311,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">2825</td>
     <td align="right">1206</td>
     <td align="right">15356</td>
-    <td align="right">2319</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 
   <tr>
@@ -315,7 +326,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">7342</td>
     <td align="right">5704</td>
     <td align="right">96018</td>
-    <td align="right">12486</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 
   <tr>
@@ -329,7 +341,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">9158</td>
     <td align="right">23820</td>
     <td align="right">454889</td>
-    <td align="right">58357</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 
   <tr>
@@ -343,7 +356,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">708</td>
     <td align="right">86972</td>
     <td align="right">1076848</td>
-    <td align="right">228555</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 
   <tr>
@@ -357,7 +371,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">36</td>
     <td align="right">264308</td>
     <td align="right">905210</td>
-    <td align="right">655340</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 
   <tr>
@@ -371,7 +386,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td></td>
     <td align="right">593184</td>
     <td align="right">103548</td>
-    <td align="right">1043779</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 
   <tr>
@@ -385,7 +401,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td></td>
     <td align="right">834637</td>
     <td align="right">284</td>
-    <td align="right">578953</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 
   <tr>
@@ -399,7 +416,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td></td>
     <td align="right">617356</td>
     <td></td>
-    <td align="right">70826</td>
+    <td align="right"></td>
+    <td></td>
   </tr>
 
   <tr>
@@ -413,7 +431,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td></td>
     <td align="right">202056</td>
     <td></td>
-    <td align="right">3130</td>
+    <td align="right"></td>
+    <td></td>
   </tr>
 
   <tr>
@@ -427,7 +446,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td></td>
     <td align="right">23648</td>
     <td></td>
-    <td align="right">1</td>
+    <td align="right"></td>
+    <td></td>
   </tr>
 
   <tr>
@@ -442,6 +462,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">1032</td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
 
   <tr>
@@ -449,7 +470,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="center">6</td>
     <td align="center" colspan="2">192</td>
     <td align="center" colspan="4">20,736</td>
-    <td align="center" colspan="3">2,654,208</td>
+    <td align="center" colspan="4">2,654,208</td>
   </tr>
 
   <tr>
@@ -463,6 +484,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">5.308</td>
     <td align="right">9.842</td>
     <td align="right">7.155</td>
-    <td align="right">8.766</td>
+    <td align="right"></td>
+    <td align="right"></td>
   </tr>
 </table>
