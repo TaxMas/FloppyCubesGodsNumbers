@@ -142,7 +142,7 @@ Since these puzzles are cuboids, only 180° turns are considered. Each one count
 
 On the 1x3x3 only, SSTM is referred to as **STM** (Slice Turn Metric), and it is equivalent to ATM.
 
-Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see the meaning of each metric.
+Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more info about metrics.
 
 # Results
 <table>
