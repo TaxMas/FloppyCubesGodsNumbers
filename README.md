@@ -77,7 +77,6 @@ To make the execution easier to monitor, the program includes a simple progress 
 Please note that this percentage only reflects the progress of the main search. Once it reaches 100%, the program still requires some additional time to verify that no new states can be generated. Therefore, the computation is not necessarily finished as soon as the progress indicator reaches 100%.
 
 # Notation
-Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see the meaning of each metric.
 
 ## 1×2×2 Cube
 
@@ -130,6 +129,20 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see th
 - **lm**: Turn the central vertical middle layer and the inner left layer 180°.
 - **fs**: Turn the central horizontal middle layer and the inner front layer 180°.
 - **bs**: Turn the central horizontal middle layer and the inner back layer 180°.
+
+# Metrics
+
+Since these puzzles are cuboids, only 180° turns are considered. Each one counts as a single move, and whole-puzzle rotations are free.
+
+- **HTM** (Half Turn Metric): any turn of an outer face counts as 1 move.
+- **SSTM** (Single Slice Turn Metric): any turn of any single layer, outer or inner, counts as 1 move.
+- **OBTM** (Outer Block Turn Metric): any turn of a block of contiguous layers that includes an outer face counts as 1 move.
+- **BTM** (Block Turn Metric): any turn of a block of contiguous layers, outer or inner, counts as 1 move.
+- **ATM** (Axial Turn Metric): any combination of turns around the same axis counts as 1 move.
+
+On the 1x3x3 only, SSTM is referred to as **STM** (Slice Turn Metric), and it is equivalent to ATM.
+
+Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) to see the meaning of each metric.
 
 # Results
 <table>
