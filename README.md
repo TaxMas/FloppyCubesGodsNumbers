@@ -176,8 +176,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
   </tr>
   
   <tr>
-    <td rowspan="3">1×4×4</td>
-    <td rowspan="3">20,736</td>
+    <td rowspan="4">1×4×4</td>
+    <td rowspan="4">20,736</td>
     <td>OBTM</td>
     <td><b>11</b></td>
     <td><code>F B Fw R Fw Rw B L Rw B Fw</code></td>
@@ -191,6 +191,11 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td>SSTM</td>
     <td><b>10</b></td>
     <td><code>F R F R r b l F f R</code></td>
+  </tr>
+  <tr>
+    <td>ATM</td>
+    <td><b>8</b></td>
+    <td><code>F R f r F R+l F+b R</code></td>
   </tr>
 
   <tr>
@@ -212,6 +217,8 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
   </tr>
 </table>
 
+> **Note (ATM only):** `+` joins layer turns on the same axis, which count as a single move. For example, `R+l` turns the `R` and `l` layers together.
+
 <table>
   <tr>
     <th>Moves</th>
@@ -221,6 +228,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <th>1×4×4 OBTM</th>
     <th>1×4×4 BTM</th>
     <th>1×4×4 SSTM</th>
+    <th>1×4×4 ATM</th>
     <th>1×5×5 OBTM</th>
     <th>1×5×5 BTM</th>
     <th>1×5×5 SSTM</th>
@@ -228,6 +236,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
 
   <tr>
     <td>0</td>
+    <td align="right">1</td>
     <td align="right">1</td>
     <td align="right">1</td>
     <td align="right">1</td>
@@ -247,6 +256,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">6</td>
     <td align="right">12</td>
     <td align="right">8</td>
+    <td align="right">14</td>
     <td align="right">8</td>
     <td align="right">20</td>
     <td align="right">10</td>
@@ -260,6 +270,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">24</td>
     <td align="right">73</td>
     <td align="right">38</td>
+    <td align="right">97</td>
     <td align="right">44</td>
     <td align="right">206</td>
     <td align="right">63</td>
@@ -273,6 +284,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">91</td>
     <td align="right">388</td>
     <td align="right">160</td>
+    <td align="right">555</td>
     <td align="right">232</td>
     <td align="right">1828</td>
     <td align="right">388</td>
@@ -286,6 +298,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">339</td>
     <td align="right">1823</td>
     <td align="right">616</td>
+    <td align="right">2825</td>
     <td align="right">1206</td>
     <td align="right">15356</td>
     <td align="right">2319</td>
@@ -299,6 +312,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">1086</td>
     <td align="right">5257</td>
     <td align="right">1788</td>
+    <td align="right">7342</td>
     <td align="right">5704</td>
     <td align="right">96018</td>
     <td align="right">12486</td>
@@ -312,6 +326,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">2670</td>
     <td align="right">9269</td>
     <td align="right">4062</td>
+    <td align="right">9158</td>
     <td align="right">23820</td>
     <td align="right">454889</td>
     <td align="right">58357</td>
@@ -325,6 +340,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">4754</td>
     <td align="right">3641</td>
     <td align="right">6180</td>
+    <td align="right">708</td>
     <td align="right">86972</td>
     <td align="right">1076848</td>
     <td align="right">228555</td>
@@ -338,6 +354,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">5562</td>
     <td align="right">272</td>
     <td align="right">5175</td>
+    <td align="right">36</td>
     <td align="right">264308</td>
     <td align="right">905210</td>
     <td align="right">655340</td>
@@ -351,6 +368,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">4139</td>
     <td></td>
     <td align="right">2232</td>
+    <td></td>
     <td align="right">593184</td>
     <td align="right">103548</td>
     <td align="right">1043779</td>
@@ -364,6 +382,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">1772</td>
     <td></td>
     <td align="right">476</td>
+    <td></td>
     <td align="right">834637</td>
     <td align="right">284</td>
     <td align="right">578953</td>
@@ -377,6 +396,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">292</td>
     <td></td>
     <td></td>
+    <td></td>
     <td align="right">617356</td>
     <td></td>
     <td align="right">70826</td>
@@ -384,6 +404,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
 
   <tr>
     <td>12</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -403,6 +424,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
     <td align="right">23648</td>
     <td></td>
     <td align="right">1</td>
@@ -410,6 +432,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
 
   <tr>
     <td>14</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -425,7 +448,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td>Total</td>
     <td align="center">6</td>
     <td align="center" colspan="2">192</td>
-    <td align="center" colspan="3">20,736</td>
+    <td align="center" colspan="4">20,736</td>
     <td align="center" colspan="3">2,654,208</td>
   </tr>
 
@@ -437,6 +460,7 @@ Click [here](https://www.speedsolving.com/wiki/index.php?title=Metric) for more 
     <td align="right">7.672</td>
     <td align="right">5.699</td>
     <td align="right">7.034</td>
+    <td align="right">5.308</td>
     <td align="right">9.842</td>
     <td align="right">7.155</td>
     <td align="right">8.766</td>
