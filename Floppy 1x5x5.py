@@ -3,8 +3,8 @@ WHITE, YELLOW, GREEN, BLUE, RED, ORANGE = range(6)
 
 # Moves allowed in each metric
 METRICS = {
-    #"OBTM": ("F", "B", "R", "L", "Fw", "Rw", "Bw", "Lw"),
-    #"BTM": ("F", "B", "R", "L", "Fw", "Rw", "Bw", "Lw", "f", "b", "r", "l", "m", "s", "rm", "lm", "fs", "bs", "M", "S"),
+    "OBTM": ("F", "B", "R", "L", "Fw", "Rw", "Bw", "Lw"),
+    "BTM": ("F", "B", "R", "L", "Fw", "Rw", "Bw", "Lw", "f", "b", "r", "l", "m", "s", "rm", "lm", "fs", "bs", "M", "S"),
     "SSTM": ("F", "B", "R", "L", "f", "b", "r", "l", "m", "s"),
     "ATM": ("R", "r", "m", "l", "L",
             "Rw", "R+m", "R+l", "M", "rm", "r+l", "r+L", "lm", "m+L", "Lw",
